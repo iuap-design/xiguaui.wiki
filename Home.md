@@ -1,6 +1,6 @@
 # xiguaui components
 
-![xiguaui_logo](https://github.com/iuap-design/xiguaui/blob/master/xiguaui_logo.png){:height="50%" width="50%"}
+![xiguaui_logo](https://github.com/iuap-design/xiguaui/blob/master/xiguaui_logo.png =200x300)
 
 [![npm version](https://img.shields.io/npm/v/xiguaui.svg)](https://www.npmjs.com/package/xiguaui)
 [![Build Status](https://img.shields.io/travis/iuap-design/xiguaui/master.svg)](https://travis-ci.org/iuap-design/xiguaui)
